@@ -1,0 +1,16 @@
+# Maven build files
+target/
+
+# Uploaded files
+uploads/
+
+# Environment variables
+.env
+.env.*
+
+# IDE files
+.idea/
+.vscode/
+
+# Logs
+*.log
